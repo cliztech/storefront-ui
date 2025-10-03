@@ -1,5 +1,34 @@
 # @storefront-ui/react
 
+## 3.0.0
+
+### Major Changes
+
+- [#2885](https://github.com/vuestorefront/storefront-ui/pull/2885) [`33935c6`](https://github.com/vuestorefront/storefront-ui/commit/33935c6f7d65892b6375a61ea0157367c6b12cd2) Thanks [@FRSgit](https://github.com/FRSgit)! - Breaking Change - Padding size for square variant of SfButton changed
+
+- [#2902](https://github.com/vuestorefront/storefront-ui/pull/2902) [`bbec9e1`](https://github.com/vuestorefront/storefront-ui/commit/bbec9e1b2a1e915fbbca23a1d5c94230652ac861) Thanks [@justyna-13](https://github.com/justyna-13)! - Breaking Change - removed flex classes from wrapper for slot in SfListItem
+
+- [#2864](https://github.com/vuestorefront/storefront-ui/pull/2864) [`a2bb3a2`](https://github.com/vuestorefront/storefront-ui/commit/a2bb3a20d7e902211e0dbb9c39fed3043597721e) Thanks [@aniamusial](https://github.com/aniamusial)! - Breaking Change - Padding left and right in SfSelect changed from 14px and 16px to 12px
+
+- [#3289](https://github.com/vuestorefront/storefront-ui/pull/3289) [`6e609e7`](https://github.com/vuestorefront/storefront-ui/commit/6e609e7624e9c5c98cfb3db8adccbd6e75db5260) Thanks [@FRSgit](https://github.com/FRSgit)! - - **[CHANGED]** default badge background color. Add className `!bg-secondary-700` explicitly in order to migrate.
+
+- [#3008](https://github.com/vuestorefront/storefront-ui/pull/3008) [`727a192`](https://github.com/vuestorefront/storefront-ui/commit/727a1929871eb9c8b7ea857b3f5cebdd3e51cf95) Thanks [@Szymon-dziewonski](https://github.com/Szymon-dziewonski)! - BREAKING CHANGE: Deprecated option `arrowKeysOn` from `useTrapFocus` is removed.
+  This option was separated and replaced by two more specialised options `arrowKeysLeftRight` and `arrowKeysUpDown`.
+  In order to migrate please one of those options or both.
+
+- [#3289](https://github.com/vuestorefront/storefront-ui/pull/3289) [`6e609e7`](https://github.com/vuestorefront/storefront-ui/commit/6e609e7624e9c5c98cfb3db8adccbd6e75db5260) Thanks [@FRSgit](https://github.com/FRSgit)! - **[BREAKING][CHANGED]** Moved from `rounded-md` to `rounded-xl` as a default styling for `SfInput`.
+
+- [#3289](https://github.com/vuestorefront/storefront-ui/pull/3289) [`6e609e7`](https://github.com/vuestorefront/storefront-ui/commit/6e609e7624e9c5c98cfb3db8adccbd6e75db5260) Thanks [@FRSgit](https://github.com/FRSgit)! - - **[BREAKING][CHANGED]** Changed `SfCheckbox` default text color. To brind the previous behaviour back, apply `!text-gray !disabled:text-gray-300 !hover:text-gray-300` to your `SfCheckbox` element.
+
+### Minor Changes
+
+- [#3283](https://github.com/vuestorefront/storefront-ui/pull/3283) [`c850705`](https://github.com/vuestorefront/storefront-ui/commit/c850705aba20c0f4a7ac969b55a50d9d8866f64c) Thanks [@FRSgit](https://github.com/FRSgit)! - - **[ADDED]** `blank` prop for SfButton component that eases out creating custom buttons. See [documentation](https://docs.storefrontui.io/v2/vue/components/button#blank-button-variants) for more details.
+
+### Patch Changes
+
+- Updated dependencies [[`31aa18f`](https://github.com/vuestorefront/storefront-ui/commit/31aa18f3dd7d85a2d2298c8fd776a5feadfc0167), [`31aa18f`](https://github.com/vuestorefront/storefront-ui/commit/31aa18f3dd7d85a2d2298c8fd776a5feadfc0167)]:
+  - @storefront-ui/tailwind-config@3.0.0
+
 ## 2.7.1
 
 ### Patch Changes
